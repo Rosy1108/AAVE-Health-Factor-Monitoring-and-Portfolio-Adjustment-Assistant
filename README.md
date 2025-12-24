@@ -96,5 +96,4 @@ The system operates on a **"Macro-Micro-Action"** loop:
 
 *Disclaimer: This project is a research prototype developed for academic purposes. It involves interactions with DeFi protocols which carry financial risk. Use on mainnet at your own risk.*
 
-If you have any questions about this project or want to get the sample dataset, please contact to: guoxuansun.william@gmail.com
 -----
